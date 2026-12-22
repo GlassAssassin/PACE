@@ -1,0 +1,1 @@
+ALTER TABLE `trait_notes` ADD `reply_json` text;

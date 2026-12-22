@@ -1,0 +1,1 @@
+ALTER TABLE `adaptations` ADD `wording_json` text;

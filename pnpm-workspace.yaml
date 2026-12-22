@@ -1,0 +1,41 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  better-sqlite3: true
+  # Comes with electron-builder for a kind of installer (Squirrel) that PACE does not make. Its install script is not run.
+  electron-winstaller: false
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@rolldown/binding-android-arm-eabi@1.2.18'
+  - '@rolldown/binding-android-arm64@1.2.18'
+  - '@rolldown/binding-darwin-arm64@1.2.18'
+  - '@rolldown/binding-darwin-x64@1.2.18'
+  - '@rolldown/binding-freebsd-x64@1.2.18'
+  - '@rolldown/binding-linux-arm-gnueabihf@1.2.18'
+  - '@rolldown/binding-linux-arm64-gnu@1.2.18'
+  - '@rolldown/binding-linux-arm64-musl@1.2.18'
+  - '@rolldown/binding-linux-ppc64-gnu@1.2.18'
+  - '@rolldown/binding-linux-s390x-gnu@1.2.18'
+  - '@rolldown/binding-linux-x64-gnu@1.2.18'
+  - '@rolldown/binding-linux-x64-musl@1.2.18'
+  - '@rolldown/binding-openharmony-arm64@1.2.18'
+  - '@rolldown/binding-win32-arm64-msvc@1.2.18'
+  - '@rolldown/binding-win32-x64-msvc@1.2.18'
+  - '@vitejs/plugin-react@6.3.0'
+  - rolldown@1.2.18
+  - vite@8.3.7
+ignoredOptionalDependencies:
+  - '@napi-rs/canvas'
+# Security fixes for packages that other packages bring in (checked with `pnpm audit`).
+# Each one moves only to a patched release of the same line, except the build tools at the end,
+# whose old lines get no patch: checked by building the package with them.
+overrides:
+  dompurify@<3.5.0: '>=3.5.0 <4'
+  katex@>=0.11.0 <0.18.2: 0.19.1
+  ws@>=8.0.0 <8.23.0: '>=8.23.0 <9'
+  cross-spawn@>=7.0.0 <7.1.1: '>=7.1.1 <8'
+  semver@>=7.0.0 <7.8.6: '>=7.8.6 <8'
+  tar@<8.0.2: '>=8.0.2 <9'
+  plist@<5.0.1: '>=5.0.1 <6'
+  esbuild@<0.25.0: '>=0.25.12 <0.26'

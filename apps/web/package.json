@@ -1,0 +1,53 @@
+{
+  "name": "@pace/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@codemirror/commands": "6.11.1",
+    "@codemirror/lang-html": "6.4.12",
+    "@codemirror/lang-javascript": "6.2.5",
+    "@codemirror/lang-python": "6.2.1",
+    "@codemirror/lang-sql": "6.10.0",
+    "@codemirror/language": "6.13.1",
+    "@fontsource-variable/bricolage-grotesque": "5.3.0",
+    "@fontsource-variable/figtree": "5.3.0",
+    "@lezer/highlight": "1.2.5",
+    "@tanstack/react-query": "5.107.1",
+    "@tonejs/midi": "2.0.28",
+    "@uiw/react-codemirror": "4.25.12",
+    "abcjs": "6.7.2",
+    "clsx": "2.1.1",
+    "dompurify": "3.5.1",
+    "katex": "0.19.1",
+    "lucide-react": "1.70.0",
+    "mermaid": "12.3.0",
+    "pitchy": "4.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "react-router": "8.5.1",
+    "rehype-katex": "7.0.1",
+    "rehype-sanitize": "6.0.0",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0",
+    "smplr": "1.2.0",
+    "tone": "15.1.22",
+    "webmidi": "3.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@pace/core": "workspace:*",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "tailwindcss": "4.3.5",
+    "vite": "8.3.7"
+  }
+}

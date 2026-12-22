@@ -1,0 +1,23 @@
+{
+  "name": "@pace/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.6",
+    "@open-spaced-repetition/binding": "0.6.1",
+    "@pace/ai": "workspace:*",
+    "@pace/core": "workspace:*",
+    "@pace/db": "workspace:*",
+    "hono": "4.13.17",
+    "pdfjs-dist": "6.5.438",
+    "sharp": "0.35.5",
+    "tsx": "4.23.15",
+    "zod": "4.6.7"
+  }
+}

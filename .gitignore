@@ -1,0 +1,19 @@
+# Third-party reference clones: read for ideas, never bundled, never executed.
+_reference/
+
+# Local review runs and scratch work.
+work/
+
+# Raw logs of real-engine check runs (docs/REAL_CHECK.md).
+evals/results/real-check/
+
+# Project-local Node runtime (downloaded from nodejs.org; see README).
+.tools/
+
+node_modules/
+dist/
+*.tsbuildinfo
+test-results/
+playwright-report/
+.vite/
+*.log

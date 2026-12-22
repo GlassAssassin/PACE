@@ -1,0 +1,161 @@
+/*
+ * The pairing screen: the only page an unpaired device is ever given. It is its own small file so
+ * that nothing of the app itself is sent before pairing. Colors follow apps/web/src/styles.css.
+ */
+:root {
+  --bg: #f4f6fc;
+  --panel: #ffffff;
+  --fg: #0a1030;
+  --muted: #545c78;
+  --line: #c3cae0;
+  --cta: #0034fb;
+  --cta-hover: #002bd4;
+  --cta-fg: #ffffff;
+  --danger: #b4231a;
+  --ok: #0f6b3f;
+  --ring: #0034fb;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #060916;
+    --panel: #0e1329;
+    --fg: #e9ecfb;
+    --muted: #9aa3c6;
+    --line: #3a4470;
+    --cta: #2f58ff;
+    --cta-hover: #4a6dff;
+    --cta-fg: #ffffff;
+    --danger: #ff9f95;
+    --ok: #8fe3a8;
+    --ring: #8fa6ff;
+    color-scheme: dark;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: calc(2rem + env(safe-area-inset-top)) calc(1.25rem + env(safe-area-inset-right)) calc(2rem + env(safe-area-inset-bottom)) calc(1.25rem + env(safe-area-inset-left));
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.tile {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: 26%;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgb(10 16 48 / 0.18);
+}
+.tile img {
+  display: block;
+}
+.name {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+p {
+  margin: 0 0 1rem;
+}
+ol {
+  margin: 0 0 1.5rem;
+  padding-left: 1.4rem;
+}
+li {
+  margin-bottom: 0.4rem;
+}
+form {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: var(--panel);
+}
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+input {
+  display: block;
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.5rem 0.9rem;
+  border: 2px solid var(--line);
+  border-radius: 1rem;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.12em;
+}
+input::placeholder {
+  color: var(--muted);
+  opacity: 0.55;
+}
+button {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cta);
+  color: var(--cta-fg);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover {
+  background: var(--cta-hover);
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+}
+#status {
+  min-height: 1.5rem;
+  margin: 0.9rem 0 0;
+  font-weight: 600;
+}
+#status.bad {
+  color: var(--danger);
+}
+#status.good {
+  color: var(--ok);
+}
+.small {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}

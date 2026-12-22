@@ -1,0 +1,1 @@
+ALTER TABLE `placement_sessions` ADD `offered_cell` text;

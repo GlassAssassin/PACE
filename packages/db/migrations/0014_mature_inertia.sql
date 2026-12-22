@@ -1,0 +1,1 @@
+ALTER TABLE `assessments` ADD `marks_json` text;

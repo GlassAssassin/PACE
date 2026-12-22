@@ -1,0 +1,1 @@
+ALTER TABLE `engine_config` ADD `api_engines_json` text;

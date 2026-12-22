@@ -1,0 +1,2 @@
+# Same line endings on every computer: some tests check the exact text of the prompt files.
+* text=auto eol=lf

@@ -1,0 +1,32 @@
+{
+  "name": "@pace/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./spans": "./src/profile/spans.ts",
+    "./widgets": "./src/widgets/index.ts",
+    "./code": "./src/code/browser.ts",
+    "./audio": "./src/audio/browser.ts",
+    "./canvas": "./src/media/browser.ts",
+    "./placement": "./src/placement/sound.ts",
+    "./handwriting": "./src/handwriting/browser.ts",
+    "./exam-timing": "./src/exams/timing.ts",
+    "./project": "./src/exams/handinLimits.ts",
+    "./engine-notice": "./src/engineNotice.ts",
+    "./remote": "./src/remote/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@k1low/hanzi-writer-data-jp": "0.8.0",
+    "@pace/db": "workspace:*",
+    "hanzi-writer-data": "2.0.1",
+    "perfect-freehand": "1.2.3",
+    "tonal": "6.5.1",
+    "ts-fsrs": "6.0.0",
+    "zod": "4.6.7"
+  }
+}

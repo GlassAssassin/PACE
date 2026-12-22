@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f6fc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#060916" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="noindex" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/pair/pair.css" />
+    <title>Pair this device with PACE</title>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <span class="tile" aria-hidden="true"><img src="/icon-192.png" alt="" width="44" height="44" /></span>
+        <span class="name">PACE</span>
+      </div>
+      <h1>Pair this device</h1>
+      <p>This is a private copy of PACE, running on its owner’s computer. Before it can be used here, this device has to be paired with it once.</p>
+      <ol>
+        <li>On the computer, open PACE and go to <strong>Settings</strong>, then <strong>Other devices</strong>.</li>
+        <li>Choose <strong>Show a pairing code</strong>.</li>
+        <li>Type the code here. It works once and lasts five minutes.</li>
+      </ol>
+      <form id="pair" novalidate>
+        <label for="code">Pairing code</label>
+        <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" maxlength="12" placeholder="0000 0000" aria-describedby="status" required />
+        <button id="go" type="submit">Pair this device</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="small">Lessons and answers stay on the computer. This device keeps only that it is paired, and a few settings of its own.</p>
+      <noscript><p class="small">Pairing needs JavaScript to be on in this browser.</p></noscript>
+    </main>
+    <script src="/pair/pair.js"></script>
+  </body>
+</html>

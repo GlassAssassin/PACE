@@ -1,0 +1,58 @@
+/* Colors for code in the editor. Keywords, text and numbers reuse the app's own variables; these two are the editor's own. */
+:root {
+  --code-keyword: var(--accent);
+  --code-string: var(--ok);
+  --code-number: var(--warn);
+  --code-name: #6a1fb0;
+  --code-property: #0a5aa8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --code-name: #d9b0ff;
+    --code-property: #86ccff;
+  }
+}
+
+:root[data-theme='dark'] {
+  --code-name: #d9b0ff;
+  --code-property: #86ccff;
+}
+
+/* The editor takes the same focus ring as the app's text fields. */
+.code-editor {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--panel);
+  transition: border-color 120ms, box-shadow 120ms;
+}
+
+.code-editor:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.code-editor textarea {
+  display: block;
+  width: 100%;
+  min-height: 9rem;
+  border: 0;
+  border-radius: 1rem;
+  background: transparent;
+  color: var(--fg);
+  padding: 12px 14px;
+  font: 15px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  resize: vertical;
+  outline: none;
+}
+
+.code-block {
+  overflow-x: auto;
+  border-radius: 1rem;
+  background: var(--sunken);
+  color: var(--fg);
+  padding: 12px 14px;
+  font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

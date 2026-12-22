@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Filled in by the sandbox server: the app origins this page takes messages from. -->
+    <meta name="pace-app-origins" content="__PACE_APP_ORIGINS__" />
+    <title>PACE code sandbox</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: transparent; }
+      #stage { position: absolute; inset: 0; }
+      #stage iframe { border: 0; width: 100%; height: 100%; background: #fff; }
+      /* Pages under test are laid out, so their styles can be read, but are kept out of sight. */
+      #bench { position: absolute; left: -10000px; top: 0; width: 800px; height: 600px; visibility: hidden; }
+      #bench iframe { border: 0; width: 800px; height: 600px; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="bench" aria-hidden="true"></div>
+    <script type="module" src="/src/runner.ts"></script>
+  </body>
+</html>

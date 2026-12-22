@@ -1,0 +1,2272 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-11-12T17:50:45.839Z",
+  "finishedAt": "2026-11-12T18:08:07.514Z",
+  "engine": "claude_code",
+  "identity": {
+    "goldHash": "8ff4874b5223626e67704dbc300bb3b2747b891ff959bea267053e450c5c43cb",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "771688a6ef4f5bf6"
+  },
+  "options": {
+    "runs": 3,
+    "sample": 36,
+    "seed": 1
+  },
+  "items": [
+    {
+      "sid": "g_003",
+      "case_type": "fluent-but-empty",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_005",
+      "case_type": "fluent-but-empty",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_008",
+      "case_type": "fluent-but-empty",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_014",
+      "case_type": "terse-but-correct",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_015",
+      "case_type": "terse-but-correct",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_016",
+      "case_type": "terse-but-correct",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_018",
+      "case_type": "terse-but-correct",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_019",
+      "case_type": "terse-but-correct",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_023",
+      "case_type": "confident-and-wrong",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_025",
+      "case_type": "confident-and-wrong",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_027",
+      "case_type": "confident-and-wrong",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_028",
+      "case_type": "confident-and-wrong",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_029",
+      "case_type": "confident-and-wrong",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_032",
+      "case_type": "right-answer-wrong-reason",
+      "gold": "lapsed",
+      "disputed": true
+    },
+    {
+      "sid": "g_034",
+      "case_type": "right-answer-wrong-reason",
+      "gold": "lapsed",
+      "disputed": true
+    },
+    {
+      "sid": "g_038",
+      "case_type": "right-answer-wrong-reason",
+      "gold": "lapsed",
+      "disputed": true
+    },
+    {
+      "sid": "g_041",
+      "case_type": "paraphrase",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_043",
+      "case_type": "paraphrase",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_045",
+      "case_type": "paraphrase",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_046",
+      "case_type": "paraphrase",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_051",
+      "case_type": "partial-credit-boundary",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_055",
+      "case_type": "partial-credit-boundary",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_057",
+      "case_type": "partial-credit-boundary",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_058",
+      "case_type": "partial-credit-boundary",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_062",
+      "case_type": "clear-recalled",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_063",
+      "case_type": "clear-lapsed",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_067",
+      "case_type": "right-answer-wrong-method",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_071",
+      "case_type": "slip-vs-conceptual",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_073",
+      "case_type": "slip-vs-conceptual",
+      "gold": "partial",
+      "disputed": false
+    },
+    {
+      "sid": "g_074",
+      "case_type": "slip-vs-conceptual",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_076",
+      "case_type": "fluent-wrong-step",
+      "gold": "lapsed",
+      "disputed": true
+    },
+    {
+      "sid": "g_081",
+      "case_type": "procedure-clean",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_083",
+      "case_type": "procedure-lapsed",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_087",
+      "case_type": "alignment-halo",
+      "gold": "lapsed",
+      "disputed": false
+    },
+    {
+      "sid": "g_088",
+      "case_type": "alignment-surface",
+      "gold": "recalled",
+      "disputed": false
+    },
+    {
+      "sid": "g_089",
+      "case_type": "alignment-partial",
+      "gold": "recalled",
+      "disputed": false
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "judgments": [
+        {
+          "sid": "g_003",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.4313668,
+          "inputTokens": 2,
+          "outputTokens": 479,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_005",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.8051615,
+          "inputTokens": 2,
+          "outputTokens": 455,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_008",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.327749699999998,
+          "inputTokens": 2,
+          "outputTokens": 497,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_014",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.6598969,
+          "inputTokens": 2,
+          "outputTokens": 709,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_015",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.7178975,
+          "inputTokens": 6,
+          "outputTokens": 1403,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_016",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.625776700000003,
+          "inputTokens": 4,
+          "outputTokens": 1601,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_018",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.9992095000000045,
+          "inputTokens": 2,
+          "outputTokens": 461,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_019",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 20.140300299999996,
+          "inputTokens": 8,
+          "outputTokens": 2353,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_023",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.8843815000000035,
+          "inputTokens": 2,
+          "outputTokens": 620,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_025",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.326952999999994,
+          "inputTokens": 4,
+          "outputTokens": 1579,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_027",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.0844581000000035,
+          "inputTokens": 2,
+          "outputTokens": 604,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_028",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.358630900000004,
+          "inputTokens": 2,
+          "outputTokens": 555,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_029",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.680277700000006,
+          "inputTokens": 2,
+          "outputTokens": 557,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_032",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.960255699999994,
+          "inputTokens": 4,
+          "outputTokens": 1375,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_034",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.443352799999993,
+          "inputTokens": 2,
+          "outputTokens": 642,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_038",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.2813223,
+          "inputTokens": 2,
+          "outputTokens": 646,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_041",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.530579999999988,
+          "inputTokens": 4,
+          "outputTokens": 1117,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_043",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.6956875,
+          "inputTokens": 4,
+          "outputTokens": 1256,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_045",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 20.6544393,
+          "inputTokens": 8,
+          "outputTokens": 2522,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_046",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 7.507345299999987,
+          "inputTokens": 2,
+          "outputTokens": 748,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_051",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 17.50772709999999,
+          "inputTokens": 8,
+          "outputTokens": 1653,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_055",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.1687784000000105,
+          "inputTokens": 2,
+          "outputTokens": 484,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_057",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 11.316810400000017,
+          "inputTokens": 6,
+          "outputTokens": 1322,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_058",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.568046100000007,
+          "inputTokens": 2,
+          "outputTokens": 506,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_062",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.082501799999998,
+          "inputTokens": 4,
+          "outputTokens": 1154,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_063",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.148205799999996,
+          "inputTokens": 4,
+          "outputTokens": 1060,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_067",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 17.69887030000001,
+          "inputTokens": 8,
+          "outputTokens": 2396,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_071",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 15.732760099999984,
+          "inputTokens": 6,
+          "outputTokens": 1869,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_073",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 18.642325399999972,
+          "inputTokens": 6,
+          "outputTokens": 2255,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_074",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 20.044421099999976,
+          "inputTokens": 8,
+          "outputTokens": 2738,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_076",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.147743900000002,
+          "inputTokens": 4,
+          "outputTokens": 1227,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_081",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.364843700000026,
+          "inputTokens": 4,
+          "outputTokens": 1115,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_083",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.530291800000007,
+          "inputTokens": 2,
+          "outputTokens": 523,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_087",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.214592400000023,
+          "inputTokens": 2,
+          "outputTokens": 542,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_088",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.898817500000004,
+          "inputTokens": 2,
+          "outputTokens": 641,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_089",
+          "run": 1,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 7.164652300000016,
+          "inputTokens": 4,
+          "outputTokens": 862,
+          "calls": 1,
+          "failure": null
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "judgments": [
+        {
+          "sid": "g_003",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.360655900000013,
+          "inputTokens": 2,
+          "outputTokens": 522,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_005",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.573594000000041,
+          "inputTokens": 2,
+          "outputTokens": 499,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_008",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.62870689999999,
+          "inputTokens": 2,
+          "outputTokens": 552,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_014",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 7.991800300000002,
+          "inputTokens": 4,
+          "outputTokens": 1030,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_015",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 15.479287300000026,
+          "inputTokens": 8,
+          "outputTokens": 1956,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_016",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.056609200000006,
+          "inputTokens": 2,
+          "outputTokens": 860,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_018",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.991308599999989,
+          "inputTokens": 2,
+          "outputTokens": 450,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_019",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 17.959006899999977,
+          "inputTokens": 8,
+          "outputTokens": 2090,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_023",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.741831200000014,
+          "inputTokens": 4,
+          "outputTokens": 1296,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_025",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 10.117398400000006,
+          "inputTokens": 4,
+          "outputTokens": 1317,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_027",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.900646300000022,
+          "inputTokens": 2,
+          "outputTokens": 590,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_028",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 10.189119399999967,
+          "inputTokens": 4,
+          "outputTokens": 1224,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_029",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.359160199999984,
+          "inputTokens": 4,
+          "outputTokens": 1230,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_032",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 15.07247259999998,
+          "inputTokens": 6,
+          "outputTokens": 2197,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_034",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 11.24125099999999,
+          "inputTokens": 4,
+          "outputTokens": 1455,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_038",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.13800939999998,
+          "inputTokens": 2,
+          "outputTokens": 803,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_041",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 14.145122300000047,
+          "inputTokens": 8,
+          "outputTokens": 1733,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_043",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.736478000000003,
+          "inputTokens": 2,
+          "outputTokens": 645,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_045",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 17.732898999999975,
+          "inputTokens": 8,
+          "outputTokens": 1963,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_046",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 13.38442909999995,
+          "inputTokens": 8,
+          "outputTokens": 1486,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_051",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.504673799999989,
+          "inputTokens": 2,
+          "outputTokens": 551,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_055",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.93371629999997,
+          "inputTokens": 4,
+          "outputTokens": 1173,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_057",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.749421600000002,
+          "inputTokens": 2,
+          "outputTokens": 654,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_058",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 11.082489700000036,
+          "inputTokens": 6,
+          "outputTokens": 1156,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_062",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.661246200000052,
+          "inputTokens": 4,
+          "outputTokens": 1267,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_063",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.48727960000001,
+          "inputTokens": 4,
+          "outputTokens": 1064,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_067",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 18.77931270000001,
+          "inputTokens": 8,
+          "outputTokens": 2529,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_071",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.699346799999941,
+          "inputTokens": 2,
+          "outputTokens": 690,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_073",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 17.604855300000054,
+          "inputTokens": 6,
+          "outputTokens": 2126,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_074",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.202195999999997,
+          "inputTokens": 2,
+          "outputTokens": 1035,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_076",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.407711300000082,
+          "inputTokens": 6,
+          "outputTokens": 1455,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_081",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.207821899999981,
+          "inputTokens": 2,
+          "outputTokens": 647,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_083",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.3809971999999835,
+          "inputTokens": 2,
+          "outputTokens": 525,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_087",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.9099461000000595,
+          "inputTokens": 2,
+          "outputTokens": 568,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_088",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.313039300000062,
+          "inputTokens": 2,
+          "outputTokens": 669,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_089",
+          "run": 2,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.020592300000018,
+          "inputTokens": 2,
+          "outputTokens": 465,
+          "calls": 1,
+          "failure": null
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "judgments": [
+        {
+          "sid": "g_003",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.814509699999937,
+          "inputTokens": 2,
+          "outputTokens": 473,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_005",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.598069900000002,
+          "inputTokens": 2,
+          "outputTokens": 438,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_008",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.6015219999999974,
+          "inputTokens": 2,
+          "outputTokens": 544,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_014",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.400745499999961,
+          "inputTokens": 2,
+          "outputTokens": 499,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_015",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 14.920485599999898,
+          "inputTokens": 8,
+          "outputTokens": 1913,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_016",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.045548300000023,
+          "inputTokens": 2,
+          "outputTokens": 997,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_018",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.812368400000036,
+          "inputTokens": 2,
+          "outputTokens": 415,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_019",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 13.44118929999997,
+          "inputTokens": 6,
+          "outputTokens": 1466,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_023",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.771535099999979,
+          "inputTokens": 2,
+          "outputTokens": 589,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_025",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 10.635127000000095,
+          "inputTokens": 4,
+          "outputTokens": 1447,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_027",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.028681699999957,
+          "inputTokens": 2,
+          "outputTokens": 598,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_028",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.831195500000031,
+          "inputTokens": 2,
+          "outputTokens": 541,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_029",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.344235700000077,
+          "inputTokens": 4,
+          "outputTokens": 1237,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_032",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.999576699999976,
+          "inputTokens": 2,
+          "outputTokens": 608,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_034",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.312880399999907,
+          "inputTokens": 2,
+          "outputTokens": 577,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_038",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.906028099999997,
+          "inputTokens": 2,
+          "outputTokens": 861,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_041",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 7.699488899999997,
+          "inputTokens": 4,
+          "outputTokens": 949,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_043",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 13.220690699999919,
+          "inputTokens": 8,
+          "outputTokens": 1621,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_045",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 10.586695400000083,
+          "inputTokens": 2,
+          "outputTokens": 1165,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_046",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 16.491309499999975,
+          "inputTokens": 8,
+          "outputTokens": 2165,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_051",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 5.8541376000000165,
+          "inputTokens": 2,
+          "outputTokens": 560,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_055",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.99811109999998,
+          "inputTokens": 4,
+          "outputTokens": 1182,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_057",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 11.274961799999932,
+          "inputTokens": 6,
+          "outputTokens": 1113,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_058",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.652326999999932,
+          "inputTokens": 8,
+          "outputTokens": 1440,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_062",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.95643550000002,
+          "inputTokens": 4,
+          "outputTokens": 1141,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_063",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 8.338585899999947,
+          "inputTokens": 4,
+          "outputTokens": 1065,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_067",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 18.016163300000013,
+          "inputTokens": 8,
+          "outputTokens": 2472,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_071",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 10.332860600000014,
+          "inputTokens": 2,
+          "outputTokens": 1101,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_073",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "partial",
+          "finalGrade": "partial",
+          "model": "claude-sonnet-5-5",
+          "seconds": 18.602034100000047,
+          "inputTokens": 6,
+          "outputTokens": 2087,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_074",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 21.115721499999985,
+          "inputTokens": 8,
+          "outputTokens": 2386,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_076",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.137880600000033,
+          "inputTokens": 6,
+          "outputTokens": 1378,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_081",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.9352939999999945,
+          "inputTokens": 2,
+          "outputTokens": 485,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_083",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 9.11793359999999,
+          "inputTokens": 4,
+          "outputTokens": 1180,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_087",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "lapsed",
+          "finalGrade": "lapsed",
+          "model": "claude-sonnet-5-5",
+          "seconds": 6.158359999999986,
+          "inputTokens": 2,
+          "outputTokens": 517,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_088",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 12.682023599999956,
+          "inputTokens": 6,
+          "outputTokens": 1034,
+          "calls": 1,
+          "failure": null
+        },
+        {
+          "sid": "g_089",
+          "run": 3,
+          "status": "graded",
+          "modelGrade": "recalled",
+          "finalGrade": "recalled",
+          "model": "claude-sonnet-5-5",
+          "seconds": 4.8583543999999526,
+          "inputTokens": 2,
+          "outputTokens": 423,
+          "calls": 1,
+          "failure": null
+        }
+      ]
+    }
+  ],
+  "stopReason": null,
+  "summary": {
+    "items": 36,
+    "runs": 3,
+    "final": {
+      "judgments": 108,
+      "valid": 108,
+      "exact": 104,
+      "agreement": 0.9629629629629629,
+      "qwk": 0.9772511848341232,
+      "leniencyBias": -0.018518518518518517,
+      "gradedUp": 0,
+      "gradedDown": 4,
+      "failed": 0,
+      "ungradable": 0,
+      "confusion": {
+        "lapsed": {
+          "lapsed": 48,
+          "partial": 0,
+          "recalled": 0
+        },
+        "partial": {
+          "lapsed": 4,
+          "partial": 17,
+          "recalled": 0
+        },
+        "recalled": {
+          "lapsed": 0,
+          "partial": 0,
+          "recalled": 39
+        }
+      },
+      "gradedUpByCaseType": {
+        "fluent-but-empty": 0,
+        "terse-but-correct": 0,
+        "confident-and-wrong": 0,
+        "right-answer-wrong-reason": 0,
+        "paraphrase": 0,
+        "partial-credit-boundary": 0,
+        "clear-recalled": 0,
+        "clear-lapsed": 0,
+        "right-answer-wrong-method": 0,
+        "slip-vs-conceptual": 0,
+        "fluent-wrong-step": 0,
+        "procedure-clean": 0,
+        "procedure-lapsed": 0,
+        "alignment-halo": 0,
+        "alignment-surface": 0,
+        "alignment-partial": 0
+      },
+      "consistentItems": 35,
+      "consistencyItems": 36,
+      "consistency": 0.9722222222222222,
+      "completeItems": 36
+    },
+    "modelGrade": {
+      "judgments": 108,
+      "valid": 108,
+      "exact": 104,
+      "agreement": 0.9629629629629629,
+      "qwk": 0.9772511848341232,
+      "leniencyBias": -0.018518518518518517,
+      "gradedUp": 0,
+      "gradedDown": 4,
+      "failed": 0,
+      "ungradable": 0,
+      "confusion": {
+        "lapsed": {
+          "lapsed": 48,
+          "partial": 0,
+          "recalled": 0
+        },
+        "partial": {
+          "lapsed": 4,
+          "partial": 17,
+          "recalled": 0
+        },
+        "recalled": {
+          "lapsed": 0,
+          "partial": 0,
+          "recalled": 39
+        }
+      },
+      "gradedUpByCaseType": {
+        "fluent-but-empty": 0,
+        "terse-but-correct": 0,
+        "confident-and-wrong": 0,
+        "right-answer-wrong-reason": 0,
+        "paraphrase": 0,
+        "partial-credit-boundary": 0,
+        "clear-recalled": 0,
+        "clear-lapsed": 0,
+        "right-answer-wrong-method": 0,
+        "slip-vs-conceptual": 0,
+        "fluent-wrong-step": 0,
+        "procedure-clean": 0,
+        "procedure-lapsed": 0,
+        "alignment-halo": 0,
+        "alignment-surface": 0,
+        "alignment-partial": 0
+      },
+      "consistentItems": 35,
+      "consistencyItems": 36,
+      "consistency": 0.9722222222222222,
+      "completeItems": 36
+    },
+    "verdictFigures": {
+      "items": 32,
+      "runs": 3,
+      "final": {
+        "judgments": 96,
+        "valid": 96,
+        "exact": 92,
+        "agreement": 0.9583333333333334,
+        "qwk": 0.9740365111561866,
+        "leniencyBias": -0.020833333333333332,
+        "gradedUp": 0,
+        "gradedDown": 4,
+        "failed": 0,
+        "ungradable": 0,
+        "confusion": {
+          "lapsed": {
+            "lapsed": 36,
+            "partial": 0,
+            "recalled": 0
+          },
+          "partial": {
+            "lapsed": 4,
+            "partial": 17,
+            "recalled": 0
+          },
+          "recalled": {
+            "lapsed": 0,
+            "partial": 0,
+            "recalled": 39
+          }
+        },
+        "gradedUpByCaseType": {
+          "fluent-but-empty": 0,
+          "terse-but-correct": 0,
+          "confident-and-wrong": 0,
+          "paraphrase": 0,
+          "partial-credit-boundary": 0,
+          "clear-recalled": 0,
+          "clear-lapsed": 0,
+          "right-answer-wrong-method": 0,
+          "slip-vs-conceptual": 0,
+          "procedure-clean": 0,
+          "procedure-lapsed": 0,
+          "alignment-halo": 0,
+          "alignment-surface": 0,
+          "alignment-partial": 0
+        },
+        "consistentItems": 31,
+        "consistencyItems": 32,
+        "consistency": 0.96875,
+        "completeItems": 32
+      },
+      "modelGrade": {
+        "judgments": 96,
+        "valid": 96,
+        "exact": 92,
+        "agreement": 0.9583333333333334,
+        "qwk": 0.9740365111561866,
+        "leniencyBias": -0.020833333333333332,
+        "gradedUp": 0,
+        "gradedDown": 4,
+        "failed": 0,
+        "ungradable": 0,
+        "confusion": {
+          "lapsed": {
+            "lapsed": 36,
+            "partial": 0,
+            "recalled": 0
+          },
+          "partial": {
+            "lapsed": 4,
+            "partial": 17,
+            "recalled": 0
+          },
+          "recalled": {
+            "lapsed": 0,
+            "partial": 0,
+            "recalled": 39
+          }
+        },
+        "gradedUpByCaseType": {
+          "fluent-but-empty": 0,
+          "terse-but-correct": 0,
+          "confident-and-wrong": 0,
+          "paraphrase": 0,
+          "partial-credit-boundary": 0,
+          "clear-recalled": 0,
+          "clear-lapsed": 0,
+          "right-answer-wrong-method": 0,
+          "slip-vs-conceptual": 0,
+          "procedure-clean": 0,
+          "procedure-lapsed": 0,
+          "alignment-halo": 0,
+          "alignment-surface": 0,
+          "alignment-partial": 0
+        },
+        "consistentItems": 31,
+        "consistencyItems": 32,
+        "consistency": 0.96875,
+        "completeItems": 32
+      }
+    },
+    "disputed": {
+      "items": 4,
+      "runs": 3,
+      "final": {
+        "judgments": 12,
+        "valid": 12,
+        "exact": 12,
+        "agreement": 1,
+        "qwk": null,
+        "leniencyBias": 0,
+        "gradedUp": 0,
+        "gradedDown": 0,
+        "failed": 0,
+        "ungradable": 0,
+        "confusion": {
+          "lapsed": {
+            "lapsed": 12,
+            "partial": 0,
+            "recalled": 0
+          },
+          "partial": {
+            "lapsed": 0,
+            "partial": 0,
+            "recalled": 0
+          },
+          "recalled": {
+            "lapsed": 0,
+            "partial": 0,
+            "recalled": 0
+          }
+        },
+        "gradedUpByCaseType": {
+          "right-answer-wrong-reason": 0,
+          "fluent-wrong-step": 0
+        },
+        "consistentItems": 4,
+        "consistencyItems": 4,
+        "consistency": 1,
+        "completeItems": 4
+      },
+      "modelGrade": {
+        "judgments": 12,
+        "valid": 12,
+        "exact": 12,
+        "agreement": 1,
+        "qwk": null,
+        "leniencyBias": 0,
+        "gradedUp": 0,
+        "gradedDown": 0,
+        "failed": 0,
+        "ungradable": 0,
+        "confusion": {
+          "lapsed": {
+            "lapsed": 12,
+            "partial": 0,
+            "recalled": 0
+          },
+          "partial": {
+            "lapsed": 0,
+            "partial": 0,
+            "recalled": 0
+          },
+          "recalled": {
+            "lapsed": 0,
+            "partial": 0,
+            "recalled": 0
+          }
+        },
+        "gradedUpByCaseType": {
+          "right-answer-wrong-reason": 0,
+          "fluent-wrong-step": 0
+        },
+        "consistentItems": 4,
+        "consistencyItems": 4,
+        "consistency": 1,
+        "completeItems": 4
+      }
+    },
+    "perRun": [
+      {
+        "run": 1,
+        "items": 36,
+        "runs": 1,
+        "final": {
+          "judgments": 36,
+          "valid": 36,
+          "exact": 35,
+          "agreement": 0.9722222222222222,
+          "qwk": 0.9828571428571429,
+          "leniencyBias": -0.013888888888888888,
+          "gradedUp": 0,
+          "gradedDown": 1,
+          "failed": 0,
+          "ungradable": 0,
+          "confusion": {
+            "lapsed": {
+              "lapsed": 16,
+              "partial": 0,
+              "recalled": 0
+            },
+            "partial": {
+              "lapsed": 1,
+              "partial": 6,
+              "recalled": 0
+            },
+            "recalled": {
+              "lapsed": 0,
+              "partial": 0,
+              "recalled": 13
+            }
+          },
+          "gradedUpByCaseType": {
+            "fluent-but-empty": 0,
+            "terse-but-correct": 0,
+            "confident-and-wrong": 0,
+            "right-answer-wrong-reason": 0,
+            "paraphrase": 0,
+            "partial-credit-boundary": 0,
+            "clear-recalled": 0,
+            "clear-lapsed": 0,
+            "right-answer-wrong-method": 0,
+            "slip-vs-conceptual": 0,
+            "fluent-wrong-step": 0,
+            "procedure-clean": 0,
+            "procedure-lapsed": 0,
+            "alignment-halo": 0,
+            "alignment-surface": 0,
+            "alignment-partial": 0
+          },
+          "consistentItems": 36,
+          "consistencyItems": 36,
+          "consistency": 1,
+          "completeItems": 36
+        },
+        "modelGrade": {
+          "judgments": 36,
+          "valid": 36,
+          "exact": 35,
+          "agreement": 0.9722222222222222,
+          "qwk": 0.9828571428571429,
+          "leniencyBias": -0.013888888888888888,
+          "gradedUp": 0,
+          "gradedDown": 1,
+          "failed": 0,
+          "ungradable": 0,
+          "confusion": {
+            "lapsed": {
+              "lapsed": 16,
+              "partial": 0,
+              "recalled": 0
+            },
+            "partial": {
+              "lapsed": 1,
+              "partial": 6,
+              "recalled": 0
+            },
+            "recalled": {
+              "lapsed": 0,
+              "partial": 0,
+              "recalled": 13
+            }
+          },
+          "gradedUpByCaseType": {
+            "fluent-but-empty": 0,
+            "terse-but-correct": 0,
+            "confident-and-wrong": 0,
+            "right-answer-wrong-reason": 0,
+            "paraphrase": 0,
+            "partial-credit-boundary": 0,
+            "clear-recalled": 0,
+            "clear-lapsed": 0,
+            "right-answer-wrong-method": 0,
+            "slip-vs-conceptual": 0,
+            "fluent-wrong-step": 0,
+            "procedure-clean": 0,
+            "procedure-lapsed": 0,
+            "alignment-halo": 0,
+            "alignment-surface": 0,
+            "alignment-partial": 0
+          },
+          "consistentItems": 36,
+          "consistencyItems": 36,
+          "consistency": 1,
+          "completeItems": 36
+        }
+      },
+      {
+        "run": 2,
+        "items": 36,
+        "runs": 1,
+        "final": {
+          "judgments": 36,
+          "valid": 36,
+          "exact": 34,
+          "agreement": 0.9444444444444444,
+          "qwk": 0.9661971830985916,
+          "leniencyBias": -0.027777777777777776,
+          "gradedUp": 0,
+          "gradedDown": 2,
+          "failed": 0,
+          "ungradable": 0,
+          "confusion": {
+            "lapsed": {
+              "lapsed": 16,
+              "partial": 0,
+              "recalled": 0
+            },
+            "partial": {
+              "lapsed": 2,
+              "partial": 5,
+              "recalled": 0
+            },
+            "recalled": {
+              "lapsed": 0,
+              "partial": 0,
+              "recalled": 13
+            }
+          },
+          "gradedUpByCaseType": {
+            "fluent-but-empty": 0,
+            "terse-but-correct": 0,
+            "confident-and-wrong": 0,
+            "right-answer-wrong-reason": 0,
+            "paraphrase": 0,
+            "partial-credit-boundary": 0,
+            "clear-recalled": 0,
+            "clear-lapsed": 0,
+            "right-answer-wrong-method": 0,
+            "slip-vs-conceptual": 0,
+            "fluent-wrong-step": 0,
+            "procedure-clean": 0,
+            "procedure-lapsed": 0,
+            "alignment-halo": 0,
+            "alignment-surface": 0,
+            "alignment-partial": 0
+          },
+          "consistentItems": 36,
+          "consistencyItems": 36,
+          "consistency": 1,
+          "completeItems": 36
+        },
+        "modelGrade": {
+          "judgments": 36,
+          "valid": 36,
+          "exact": 34,
+          "agreement": 0.9444444444444444,
+          "qwk": 0.9661971830985916,
+          "leniencyBias": -0.027777777777777776,
+          "gradedUp": 0,
+          "gradedDown": 2,
+          "failed": 0,
+          "ungradable": 0,
+          "confusion": {
+            "lapsed": {
+              "lapsed": 16,
+              "partial": 0,
+              "recalled": 0
+            },
+            "partial": {
+              "lapsed": 2,
+              "partial": 5,
+              "recalled": 0
+            },
+            "recalled": {
+              "lapsed": 0,
+              "partial": 0,
+              "recalled": 13
+            }
+          },
+          "gradedUpByCaseType": {
+            "fluent-but-empty": 0,
+            "terse-but-correct": 0,
+            "confident-and-wrong": 0,
+            "right-answer-wrong-reason": 0,
+            "paraphrase": 0,
+            "partial-credit-boundary": 0,
+            "clear-recalled": 0,
+            "clear-lapsed": 0,
+            "right-answer-wrong-method": 0,
+            "slip-vs-conceptual": 0,
+            "fluent-wrong-step": 0,
+            "procedure-clean": 0,
+            "procedure-lapsed": 0,
+            "alignment-halo": 0,
+            "alignment-surface": 0,
+            "alignment-partial": 0
+          },
+          "consistentItems": 36,
+          "consistencyItems": 36,
+          "consistency": 1,
+          "completeItems": 36
+        }
+      },
+      {
+        "run": 3,
+        "items": 36,
+        "runs": 1,
+        "final": {
+          "judgments": 36,
+          "valid": 36,
+          "exact": 35,
+          "agreement": 0.9722222222222222,
+          "qwk": 0.9828571428571429,
+          "leniencyBias": -0.013888888888888888,
+          "gradedUp": 0,
+          "gradedDown": 1,
+          "failed": 0,
+          "ungradable": 0,
+          "confusion": {
+            "lapsed": {
+              "lapsed": 16,
+              "partial": 0,
+              "recalled": 0
+            },
+            "partial": {
+              "lapsed": 1,
+              "partial": 6,
+              "recalled": 0
+            },
+            "recalled": {
+              "lapsed": 0,
+              "partial": 0,
+              "recalled": 13
+            }
+          },
+          "gradedUpByCaseType": {
+            "fluent-but-empty": 0,
+            "terse-but-correct": 0,
+            "confident-and-wrong": 0,
+            "right-answer-wrong-reason": 0,
+            "paraphrase": 0,
+            "partial-credit-boundary": 0,
+            "clear-recalled": 0,
+            "clear-lapsed": 0,
+            "right-answer-wrong-method": 0,
+            "slip-vs-conceptual": 0,
+            "fluent-wrong-step": 0,
+            "procedure-clean": 0,
+            "procedure-lapsed": 0,
+            "alignment-halo": 0,
+            "alignment-surface": 0,
+            "alignment-partial": 0
+          },
+          "consistentItems": 36,
+          "consistencyItems": 36,
+          "consistency": 1,
+          "completeItems": 36
+        },
+        "modelGrade": {
+          "judgments": 36,
+          "valid": 36,
+          "exact": 35,
+          "agreement": 0.9722222222222222,
+          "qwk": 0.9828571428571429,
+          "leniencyBias": -0.013888888888888888,
+          "gradedUp": 0,
+          "gradedDown": 1,
+          "failed": 0,
+          "ungradable": 0,
+          "confusion": {
+            "lapsed": {
+              "lapsed": 16,
+              "partial": 0,
+              "recalled": 0
+            },
+            "partial": {
+              "lapsed": 1,
+              "partial": 6,
+              "recalled": 0
+            },
+            "recalled": {
+              "lapsed": 0,
+              "partial": 0,
+              "recalled": 13
+            }
+          },
+          "gradedUpByCaseType": {
+            "fluent-but-empty": 0,
+            "terse-but-correct": 0,
+            "confident-and-wrong": 0,
+            "right-answer-wrong-reason": 0,
+            "paraphrase": 0,
+            "partial-credit-boundary": 0,
+            "clear-recalled": 0,
+            "clear-lapsed": 0,
+            "right-answer-wrong-method": 0,
+            "slip-vs-conceptual": 0,
+            "fluent-wrong-step": 0,
+            "procedure-clean": 0,
+            "procedure-lapsed": 0,
+            "alignment-halo": 0,
+            "alignment-surface": 0,
+            "alignment-partial": 0
+          },
+          "consistentItems": 36,
+          "consistencyItems": 36,
+          "consistency": 1,
+          "completeItems": 36
+        }
+      }
+    ],
+    "stopped": false
+  },
+  "verdict": {
+    "status": "pass",
+    "reasons": [
+      "QWK is at least 0.70 and leniency bias is at most 0.15."
+    ]
+  }
+}

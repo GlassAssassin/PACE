@@ -1,0 +1,23 @@
+{
+  "name": "@pace/sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "pyodide": "314.0.7",
+    "quickjs-emscripten-core": "0.32.0",
+    "sql.js": "1.16.0",
+    "sucrase": "3.35.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@pace/core": "workspace:*",
+    "typescript": "6.0.3",
+    "vite": "8.3.7"
+  }
+}

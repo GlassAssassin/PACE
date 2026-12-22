@@ -1,0 +1,398 @@
+@import 'tailwindcss';
+/* Both fonts are bundled with the app (OFL-1.1): nothing is fetched from the network. */
+@import '@fontsource-variable/figtree';
+@import '@fontsource-variable/figtree/wght-italic.css';
+@import '@fontsource-variable/bricolage-grotesque';
+
+/*
+ * Color tokens. Light is the default; dark follows the system unless the profile picks a theme.
+ * The look follows the logo: its blue for anything to press or follow, deep navy for the dark
+ * panels, white for the path through them, and a hue per skill.
+ */
+:root {
+  --bg: #f4f6fc;
+  --panel: #ffffff;
+  --sunken: #ebeef8;
+  --fg: #0a1030;
+  --muted: #545c78;
+  --line: #dde2f0;
+  --accent: #0034fb;
+  --accent-fg: #ffffff;
+  --accent-soft: #e3e9ff;
+  --accent-2: #5b7dff;
+  --cta: #0034fb;
+  --cta-hover: #002bd4;
+  --cta-fg: #ffffff;
+  --ink: #0a1030;
+  --ink-raised: #18215a;
+  --ink-fg: #eef1ff;
+  --ink-muted: #a6afd6;
+  --spark: #9db2ff;
+  --done: #0034fb;
+  --doing: #a9bcff;
+  --warn: #8a4b00;
+  --warn-soft: #fff0d2;
+  --danger: #b4231a;
+  --danger-soft: #fde8e4;
+  --ok: #0f6b3f;
+  --ok-soft: #dff4e5;
+  --glow: rgb(0 52 251 / 0.13);
+  --glow-2: rgb(123 97 255 / 0.1);
+  --shadow-color: 10 16 48;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #060916;
+    --panel: #0e1329;
+    --sunken: #171d3a;
+    --fg: #e9ecfb;
+    --muted: #9aa3c6;
+    --line: #232b50;
+    --accent: #8fa6ff;
+    --accent-fg: #06102e;
+    --accent-soft: #1a2454;
+    --accent-2: #5b7dff;
+    --cta: #2f58ff;
+    --cta-hover: #4a6dff;
+    --cta-fg: #ffffff;
+    --ink: #04060f;
+    --ink-raised: #0e1329;
+    --ink-fg: #e9ecfb;
+    --ink-muted: #8f98bd;
+    --spark: #9db2ff;
+    --done: #8fa6ff;
+    --doing: #3b4b96;
+    --warn: #f3c06c;
+    --warn-soft: #33280f;
+    --danger: #ff9f95;
+    --danger-soft: #3a1d1a;
+    --ok: #8fe3a8;
+    --ok-soft: #16301f;
+    --glow: rgb(47 88 255 / 0.2);
+    --glow-2: rgb(123 97 255 / 0.12);
+    --shadow-color: 0 0 0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #060916;
+  --panel: #0e1329;
+  --sunken: #171d3a;
+  --fg: #e9ecfb;
+  --muted: #9aa3c6;
+  --line: #232b50;
+  --accent: #8fa6ff;
+  --accent-fg: #06102e;
+  --accent-soft: #1a2454;
+  --accent-2: #5b7dff;
+  --cta: #2f58ff;
+  --cta-hover: #4a6dff;
+  --cta-fg: #ffffff;
+  --ink: #04060f;
+  --ink-raised: #0e1329;
+  --ink-fg: #e9ecfb;
+  --ink-muted: #8f98bd;
+  --spark: #9db2ff;
+  --done: #8fa6ff;
+  --doing: #3b4b96;
+  --warn: #f3c06c;
+  --warn-soft: #33280f;
+  --danger: #ff9f95;
+  --danger-soft: #3a1d1a;
+  --ok: #8fe3a8;
+  --ok-soft: #16301f;
+  --glow: rgb(47 88 255 / 0.2);
+  --glow-2: rgb(123 97 255 / 0.12);
+  --shadow-color: 0 0 0;
+  color-scheme: dark;
+}
+/* On the dark panels the thing to press is white, like the path in the logo. */
+.on-ink {
+  --cta: #ffffff;
+  --cta-hover: #e3e9ff;
+  --cta-fg: #0034fb;
+}
+
+/* A hue per skill, so each course has its own color wherever it appears. */
+.hue-0 {
+  --hue: #6746e5;
+  --hue-soft: #ebe6ff;
+}
+.hue-1 {
+  --hue: #b83f2a;
+  --hue-soft: #ffe7e1;
+}
+.hue-2 {
+  --hue: #166cbb;
+  --hue-soft: #e0f0ff;
+}
+.hue-3 {
+  --hue: #9e5c00;
+  --hue-soft: #ffefcf;
+}
+.hue-4 {
+  --hue: #ba3377;
+  --hue-soft: #ffe4f0;
+}
+.hue-5 {
+  --hue: #0a786d;
+  --hue-soft: #d9f5f1;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .hue-0 {
+    --hue: #b9a8ff;
+    --hue-soft: #251e47;
+  }
+  :root:not([data-theme='light']) .hue-1 {
+    --hue: #ffa08d;
+    --hue-soft: #3e2019;
+  }
+  :root:not([data-theme='light']) .hue-2 {
+    --hue: #8ac7ff;
+    --hue-soft: #132b42;
+  }
+  :root:not([data-theme='light']) .hue-3 {
+    --hue: #f5c25f;
+    --hue-soft: #392b0f;
+  }
+  :root:not([data-theme='light']) .hue-4 {
+    --hue: #ff9fcd;
+    --hue-soft: #3c1a2c;
+  }
+  :root:not([data-theme='light']) .hue-5 {
+    --hue: #72ddd0;
+    --hue-soft: #10312e;
+  }
+}
+:root[data-theme='dark'] .hue-0 {
+  --hue: #b9a8ff;
+  --hue-soft: #251e47;
+}
+:root[data-theme='dark'] .hue-1 {
+  --hue: #ffa08d;
+  --hue-soft: #3e2019;
+}
+:root[data-theme='dark'] .hue-2 {
+  --hue: #8ac7ff;
+  --hue-soft: #132b42;
+}
+:root[data-theme='dark'] .hue-3 {
+  --hue: #f5c25f;
+  --hue-soft: #392b0f;
+}
+:root[data-theme='dark'] .hue-4 {
+  --hue: #ff9fcd;
+  --hue-soft: #3c1a2c;
+}
+:root[data-theme='dark'] .hue-5 {
+  --hue: #72ddd0;
+  --hue-soft: #10312e;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-sunken: var(--sunken);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  /* The logo's own blue, the same in both themes. */
+  --color-brand: #0034fb;
+  --color-accent-2: var(--accent-2);
+  --color-spark: var(--spark);
+  --color-done: var(--done);
+  --color-doing: var(--doing);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-fg: var(--cta-fg);
+  --color-ink: var(--ink);
+  --color-ink-raised: var(--ink-raised);
+  --color-ink-fg: var(--ink-fg);
+  --color-ink-muted: var(--ink-muted);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-hue: var(--hue);
+  --color-hue-soft: var(--hue-soft);
+  --font-sans: 'Figtree Variable', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Figtree Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Cascadia Code', 'Cascadia Mono', Consolas, ui-monospace, monospace;
+  --shadow-card: 0 1px 2px rgb(var(--shadow-color) / 0.04), 0 4px 16px -6px rgb(var(--shadow-color) / 0.1);
+  --shadow-lift: 0 2px 4px rgb(var(--shadow-color) / 0.05), 0 16px 36px -12px rgb(var(--shadow-color) / 0.22);
+  --animate-rise: rise 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-pop: pop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: 'ss01';
+}
+h1,
+h2 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+::selection {
+  background: var(--accent-soft);
+  color: var(--fg);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+/* Text fields show focus with their own border and ring. A slider is not one: it keeps the outline. */
+input:not([type='checkbox']):not([type='radio']):not([type='range']):focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* The soft light behind a page's top, so the canvas is not one flat color. */
+.page-glow {
+  background:
+    radial-gradient(60rem 24rem at 85% -8rem, var(--glow), transparent 70%),
+    radial-gradient(40rem 20rem at 0% -6rem, var(--glow-2), transparent 70%);
+}
+
+/* Rendered lesson text. */
+.prose-pace {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+.prose-pace > * + * {
+  margin-top: 0.8em;
+}
+.prose-pace h1,
+.prose-pace h2,
+.prose-pace h3 {
+  font-family: var(--font-display);
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.prose-pace h1 {
+  font-size: 1.45rem;
+}
+.prose-pace h2 {
+  font-size: 1.25rem;
+}
+.prose-pace h3 {
+  font-size: 1.1rem;
+}
+.prose-pace strong {
+  font-weight: 650;
+}
+.prose-pace ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.prose-pace ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.prose-pace li::marker {
+  color: var(--accent);
+}
+.prose-pace code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--sunken);
+  padding: 0.12em 0.4em;
+  border-radius: 6px;
+}
+.prose-pace pre {
+  background: var(--sunken);
+  padding: 0.9em 1.1em;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+.prose-pace pre code {
+  background: none;
+  padding: 0;
+}
+.prose-pace a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-pace table {
+  border-collapse: collapse;
+}
+.prose-pace th,
+.prose-pace td {
+  border: 1px solid var(--line);
+  padding: 0.4em 0.7em;
+}
+.prose-pace th {
+  background: var(--sunken);
+  text-align: left;
+}
+.prose-pace blockquote {
+  border-left: 3px solid var(--accent);
+  padding-left: 1em;
+  color: var(--muted);
+}
+
+/*
+ * A phone's edges and its on-screen keyboard (Phase 6, Part 6b). The page may draw under the notch
+ * and the home bar (index.html: viewport-fit=cover); this keeps what is read and pressed clear of
+ * them. On a computer every inset is zero and nothing moves.
+ */
+:root {
+  /* The height the on-screen keyboard covers, kept by src/keyboard.ts. */
+  --kb: 0px;
+}
+body {
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+/* For what is pinned to the bottom of the screen: above the home bar, above the keyboard, and never taller than what is left. */
+.kb-clear {
+  margin-bottom: max(env(safe-area-inset-bottom), var(--kb));
+  max-height: calc(100dvh - var(--kb) - env(safe-area-inset-top) - 0.5rem);
+}

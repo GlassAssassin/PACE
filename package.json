@@ -1,0 +1,40 @@
+{
+  "name": "pace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,green \"pnpm --filter @pace/server dev\" \"pnpm --filter @pace/web dev\"",
+    "build": "pnpm --filter @pace/web build && pnpm --filter @pace/sandbox build",
+    "serve": "pnpm --filter @pace/server start",
+    "start": "pnpm build && node apps/launcher/launch.mjs",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File apps/launcher/make-shortcut.ps1",
+    "package": "pnpm build && pnpm --filter @pace/desktop run package",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "lint": "eslint .",
+    "typecheck": "pnpm -r typecheck && tsc -p scripts/tsconfig.json",
+    "db:generate": "pnpm --filter @pace/db generate",
+    "licenses:check": "node scripts/license-check.mjs",
+    "prove:tutor": "tsx scripts/prove-tutor-protocol.ts",
+    "try:skill": "tsx scripts/try-skill.ts",
+    "eval:benchmark": "tsx scripts/benchmark.ts",
+    "eval:real-check": "tsx scripts/real-check.ts",
+    "eval:grader": "tsx scripts/grader-audit.ts",
+    "ci": "pnpm lint && pnpm typecheck && pnpm test && pnpm licenses:check"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/node": "24.19.2",
+    "concurrently": "10.0.7",
+    "eslint": "10.14.0",
+    "fast-check": "4.10.2",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.1",
+    "vitest": "5.1.0"
+  }
+}

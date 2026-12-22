@@ -1,0 +1,63 @@
+# The Windows installer (Phase 6, Part 6a). Run with "pnpm package" from the project folder.
+# Nothing here signs the installer: it is unsigned, and Windows says so when it is opened
+# (see the README).
+appId: app.pace.desktop
+productName: PACE
+artifactName: PACE-Setup-${version}.${ext}
+
+directories:
+  output: dist/release
+
+# The shell is one file with nothing to install beside it. Everything else the app needs is laid out by
+# scripts/stage.mjs and carried as plain files, outside the archive, so the server can read them.
+files:
+  - dist/main.cjs
+  - package.json
+extraResources:
+  - from: dist/stage/pace
+    to: pace
+asar: true
+
+# Lock the Electron binary down. The server runs on its own bundled Node (resources\pace\node), never
+# on Electron, so Electron is never needed as a plain Node: starting it with Node's switches or
+# environment variables does nothing, and only the app's own sealed archive is ever loaded.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableCookieEncryption: true
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  grantFileProtocolExtraPrivileges: false
+
+# Nothing is compiled here: the native modules were built for the bundled Node, not for Electron.
+npmRebuild: false
+nodeGypRebuild: false
+electronLanguages:
+  - en-US
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: ../launcher/pace.ico
+
+nsis:
+  # A normal step-by-step installer, for this user only: no administrator rights are asked for.
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  # No helper for asking for administrator rights is packed either: nothing here ever asks.
+  packElevateHelper: false
+  allowToChangeInstallationDirectory: true
+  # The Start-menu entry has its own name, so it never replaces the shortcut that "pnpm shortcut" makes.
+  shortcutName: PACE Desktop
+  createStartMenuShortcut: true
+  createDesktopShortcut: false
+  runAfterFinish: false
+  uninstallDisplayName: PACE
+  # The learner's data is in %USERPROFILE%\.pace, which the uninstaller never touches.
+  deleteAppDataOnUninstall: false
+  # build/installer.nsh adds one message to the uninstaller: the data folder was not touched, and where it is.
+  include: build/installer.nsh
